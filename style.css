@@ -1,0 +1,143 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    padding: 20px;
+}
+
+/* Page Title */
+h1 {
+    color: #fff;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Days Selection */
+.days-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 40px;
+}
+
+.days-container input[type="radio"] {
+    display: none;
+}
+
+.days-container label {
+    background: #fff;
+    color: #333;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+    font-size: 1rem;
+}
+
+.days-container label:hover {
+    transform: scale(1.2);
+    background: #ff6b6b;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.days-container input[type="radio"]:checked + label {
+    background: #ffa502;
+    color: #fff;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+    transform: scale(1.3);
+}
+
+/* Hide all day radio buttons */
+input[type="radio"][name="day"] {
+    display: none;
+}
+
+/* Quote Container */
+.quote-container {
+    position: relative;
+    width: 90%;
+    max-width: 700px;
+}
+
+.quote-container .quote {
+    display: none;
+    background: linear-gradient(135deg, #fff, #f1f1f1);
+    padding: 40px 30px;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    font-size: 1.3rem;
+    text-align: center;
+    line-height: 1.5;
+    transition: transform 0.5s ease, box-shadow 0.5s ease;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+
+.quote-container .quote:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Show quote when corresponding day is checked */
+#day1:checked ~ .quote-container #q1,
+#day2:checked ~ .quote-container #q2,
+#day3:checked ~ .quote-container #q3,
+#day4:checked ~ .quote-container #q4,
+#day5:checked ~ .quote-container #q5,
+#day6:checked ~ .quote-container #q6,
+#day7:checked ~ .quote-container #q7,
+#day8:checked ~ .quote-container #q8,
+#day9:checked ~ .quote-container #q9,
+#day10:checked ~ .quote-container #q10,
+#day11:checked ~ .quote-container #q11,
+#day12:checked ~ .quote-container #q12,
+#day13:checked ~ .quote-container #q13,
+#day14:checked ~ .quote-container #q14,
+#day15:checked ~ .quote-container #q15,
+#day16:checked ~ .quote-container #q16,
+#day17:checked ~ .quote-container #q17,
+#day18:checked ~ .quote-container #q18,
+#day19:checked ~ .quote-container #q19,
+#day20:checked ~ .quote-container #q20,
+#day21:checked ~ .quote-container #q21,
+#day22:checked ~ .quote-container #q22,
+#day23:checked ~ .quote-container #q23,
+#day24:checked ~ .quote-container #q24,
+#day25:checked ~ .quote-container #q25,
+#day26:checked ~ .quote-container #q26,
+#day27:checked ~ .quote-container #q27,
+#day28:checked ~ .quote-container #q28,
+#day29:checked ~ .quote-container #q29,
+#day30:checked ~ .quote-container #q30 {
+    display: block;
+}
+
+/* Optional: Add small emojis for fun */
+.quote-container .quote::before {
+    content: "🌟";
+    display: block;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
